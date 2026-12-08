@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Профиль пользователя — GGPC-STORE</title>
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="profilestyle.css">
+    <link rel="stylesheet" href="extra.css">
+    <link rel="stylesheet" href="shop.css">
+</head>
+<body class="bg-dark-page text-white">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark-navbar">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div class="d-flex align-items-center">
+                <a class="navbar-brand font-weight-bold text-white mr-4"                 href="index.html">
+                    GGPC-<span style="color: #00ff66;">STORE</span>
+                </a>
+                <span class="text-muted small d-none d-md-inline">📍 <span data-city-label>Астана</span></span>
+            </div>
+
+            <ul class="nav nav-pills mb-0">
+                <li class="nav-item"><a class="nav-link" href="                index.html">Главная</a></li>
+                <li class="nav-item"><a class="nav-link" href="index.html#catalog">Каталог</a></li>
+                <li class="nav-item"><a class="nav-link active" href="profile.html">Профиль</a></li>
+                <li class="nav-item"><a class="nav-link" href="cart.html">Корзина (<span class="cart-badge">0</span>)</a></li>
+                <li class="nav-item"><a class="nav-link" href="sitemap.html">Карта сайта</a></li>
+            </ul>
+
+            <div class="d-none d-lg-block text-white font-weight-bold small">
+                +7 (708) 721-71-71
+            </div>
+        </div>
+    </nav>
+
+    <div class="container py-5">
+        <h1 class="page-main-title text-center mb-4">Профиль пользователя</h1>
+
+        <div class="hyper-notice-box mb-5">
+            Добро пожаловать в личный кабинет! Здесь отображаются ваши персональные данные и оформленные заказы.
+        </div>
+
+        <div class="row">
+            <div class="col-lg-4 mb-4">
+                <div class="profile-card">
+                    <div class="avatar-box mb-3 text-center">
+                        <div class="avatar-circle">КА</div>
+                    </div>
+                    <h3 class="text-center text-white font-weight-bold mb-1">Киреев Азамат</h3>
+                    <p class="text-center text-muted mb-4"><span data-city-label>Астана</span>, Казахстан</p>
+                    
+                    <div class="profile-info-item">
+                        <span class="info-label">Email:</span>
+                        <span class="info-value">azamat@example.kz</span>
+                    </div>
+                    <div class="profile-info-item">
+                        <span class="info-label">Телефон:</span>
+                        <span class="info-value">+7 (708) 721-71-71</span>
+                    </div>
+                    <div class="profile-info-item">
+                        <span class="info-label">Статус:</span>
+                        <span class="badge badge-neon">Премиум клиент</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-8 mb-4">
+                <div class="profile-card">
+                    <h3 class="card-title mb-4">Мои сборки и заказы</h3>
+
+                    <div id="profileOrdersList">
+                        <div class="empty-orders-box mb-4">
+                            Список активных заказов пуст
+                        </div>
+                    </div>
+
+                    <p class="text-muted">
+                        Перейдите в конфигуратор, чтобы собрать систему под свои задачи и оформить заказ через корзину.
+                    </p>
+                    <a href="index.html#configurator" class="btn btn-amber mt-2">Перейти в конфигуратор</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+    <script src="extra.js"></script>
+    <script src="shop.js"></script>
+</body>
+</html>
